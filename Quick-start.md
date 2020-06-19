@@ -28,7 +28,7 @@ targets:
 Then, use ```md2book -t html --open```. You will have a book containing both `my_super_book.md` and `chapter2.md`. You can add as many files as you want. You can also compile into another format, by changing the target (`-t`).
 
 ```
-md2book -t pdf # To generate in pdf. Add --open to open it automaticly
+md2book -t pdf # To generate in pdf. Add --open to open it automatically
 md2book -t docx # Microsoft office word document
 md2book -t ebook # epub document
 ```
