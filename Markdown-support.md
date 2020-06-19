@@ -1,0 +1,12 @@
+The markdown syntax supported is :
+
+- The basic markdown syntax (See [this guide](https://www.markdownguide.org/getting-started/))
+- The additional simple syntax used by [typora](https://typora.io/) :
+  - `==highlighted text==`
+  - `~~stroke text~~`
+  - ``` `inline code` ```
+  - `sub~script~` and `super^script^`
+  - (Underlined with HTML : `<u>underlined</u>`)
+- Tables
+- HTML elements
+- Simple line break are kept (transformed into the `<br />` HTML element)
