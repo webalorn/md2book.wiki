@@ -1,4 +1,4 @@
-Fonts can be used in the document by setting the default font for the book (see "Book configuration file"), or by using templates (see "templates").
+Fonts can be used in the document by setting the default font for the book (see "Book configuration file"), or by using templates (see "templates"). They work with html, pdf and ebook documents.
 
 # How to use a font
 
@@ -46,3 +46,73 @@ some/path                           [DIRECTORY]
         myfont-normal-300.ttf
         myfont-italic-300.ttf
 ```
+
+# Md2book fonts
+
+The name you should use to include / use this font is given between brackets. 
+
+## Open Sans (`opensans`)
+
+This is the default font. Sans serif.
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/opensans/preview.png)
+
+## EB Garamond (`garamond`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/garamond/preview.png)
+
+## Libre Caslon (`caslon`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/caslon/preview.png)
+
+## Playfair (`playfair`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/playfair/preview.png)
+
+## Allura (`allura`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/allura/preview.png)
+
+## Metropolis (`metropolis`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/metropolis/preview.png)
+
+## 1942 report (`1942`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/1942/preview.png)
+
+## Aquiline 2 (`aquiline`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/aquiline/preview.png)
+
+## Calligraffiti (`calligraffiti`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/calligraffiti/preview.png)
+
+## Conspiracy (`conspiracy`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/conspiracy/preview.png)
+
+## Drakon (`drakon`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/drakon/preview.jpg)
+
+## Dwarves (`dwarves`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/dwarves/preview.jpg)
+
+## Deutsch Gothic (`gothic`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/gothic/preview.png)
+
+## Silkscreen (`pixel`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/pixel/preview.png)
+
+## Rothenburg Decorative (`rothenburg`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/rothenburg/preview.png)
+
+## Sci-Fi (`scifi`)
+
+![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/scifi/preview.jpg)
