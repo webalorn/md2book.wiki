@@ -33,7 +33,7 @@ md2book -t docx # Microsoft office word document
 md2book -t ebook # epub document
 ```
 
-[This documents contains](https://github.com/webalorn/md2book/blob/master/examples/reference/generated/reference.pdf) a reference of most of the styles and templates you can use in a document, and is the rendered version is available here. Download the pdf to be able to click links. It has been generated using `md2book`, and the source is [available here](https://github.com/webalorn/md2book/blob/master/examples/reference/book.md). For more informations, read the next pages.
+[This documents contains](https://github.com/webalorn/md2book/blob/master/examples/reference/generated/reference.pdf) a reference of most of the styles and templates you can use in a document, and is the rendered version is available here. Download the pdf to be able to click links. It has been generated using `md2book`, and the source is [available here](https://raw.githubusercontent.com/webalorn/md2book/master/examples/reference/book.md). For more informations, read the next pages.
 
 ## Next steps
 
