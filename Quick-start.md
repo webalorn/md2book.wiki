@@ -34,3 +34,7 @@ md2book -t ebook # epub document
 ```
 
 [This documents contains](https://github.com/webalorn/md2book/blob/master/examples/reference/generated/reference.pdf) a reference of most of the styles and templates you can use in a document, and is the rendered version is available here. Download the pdf to be able to click links. It has been generated using `md2book`, and the source is [available here](https://github.com/webalorn/md2book/blob/master/examples/reference/book.md). For more informations, read the next pages.
+
+## Next steps
+
+If you want to know more about md2book, the full documentation is accessible with the sidebar.
