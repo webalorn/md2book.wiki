@@ -68,64 +68,64 @@ The name you should use to include / use this font is given between brackets.
 
 This is the default font. Sans serif.
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/opensans/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/opensans/preview.png)
 
 ## EB Garamond (`garamond`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/garamond/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/garamond/preview.png)
 
 ## Libre Caslon (`caslon`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/caslon/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/caslon/preview.png)
 
 ## Playfair (`playfair`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/playfair/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/playfair/preview.png)
 
 ## Allura (`allura`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/allura/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/allura/preview.png)
 
 ## Metropolis (`metropolis`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/metropolis/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/metropolis/preview.png)
 
 ## 1942 report (`1942`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/1942/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/1942/preview.png)
 
 ## Aquiline 2 (`aquiline`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/aquiline/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/aquiline/preview.png)
 
 ## Calligraffiti (`calligraffiti`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/calligraffiti/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/calligraffiti/preview.png)
 
 ## Conspiracy (`conspiracy`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/conspiracy/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/conspiracy/preview.png)
 
 ## Drakon (`drakon`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/drakon/preview.jpg)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/drakon/preview.jpg)
 
 ## Dwarves (`dwarves`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/dwarves/preview.jpg)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/dwarves/preview.jpg)
 
 ## Deutsch Gothic (`gothic`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/gothic/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/gothic/preview.png)
 
 ## Silkscreen (`pixel`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/pixel/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/pixel/preview.png)
 
 ## Rothenburg Decorative (`rothenburg`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/rothenburg/preview.png)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/rothenburg/preview.png)
 
 ## Sci-Fi (`scifi`)
 
-![](https://raw.githubusercontent.com/webalorn/md2book/master/fonts/scifi/preview.jpg)
+![](https://raw.githubusercontent.com/webalorn/md2book/master/md2book/data/fonts/scifi/preview.jpg)
