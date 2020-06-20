@@ -1,5 +1,7 @@
 Fonts can be used in the document by setting the default font for the book (see "Book configuration file"), or by using templates (see "templates"). They work with html, pdf and ebook documents.
 
+-> [Go to font list](#md2book-fonts)
+
 # How to use a font
 
 ### Font installed in your computer
@@ -10,14 +12,16 @@ To NOT use a default font, type `no` in the `font : default` field in the `book.
 
 ### Md2book font
 
-Md2book has a basic set of font families. They all belongs to their creators, but mostly have an open licence. They are detailed below. You can use them as any other font, but first need to include them with the configuration file (book.yml) :
+Md2book has a basic set of font families. They all belongs to their creators, but mostly have an open licence. They are [listed below](#md2book-fonts). You can use them as any other font, and they are automatically loaded if used as default font or with templates.
+
+If you only want to use them with custom css, you can force them to be loaded with the configuration file, as shown below. But you will probably not need it.
 
 ```yaml
         font:
-            include
+            include: 
                 - metropolis
                 - gothic
-                - Other font names
+                - And other fonts...
 ```
 
 ### Custom font
@@ -46,6 +50,15 @@ some/path                           [DIRECTORY]
         myfont-normal-300.ttf
         myfont-italic-300.ttf
 ```
+
+And in the configuration file :
+
+```yaml
+        font:
+            include: 
+                - path/to/directory/myfont
+```
+
 
 # Md2book fonts
 
