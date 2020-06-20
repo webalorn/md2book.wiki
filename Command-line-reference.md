@@ -18,11 +18,14 @@ Giving a path to the command (`md2book some/path/`) will compile all the files i
 
 `-h`, `--help` : Show the help message and exit
 
-`-t [TARGET]`, `--target [TARGET]` : select the target for the compilation. `main` is the default target. You can use any target defined in the `book.yml` document, and any format supported by md2book (See supported formats). If the target is a valid format but is not defined in the configuration file, it will the `main` target, where the format is replaced by the one you gave. For exemple, if you use `md2book -t ebook`, it will compile the `main` target, but into an ebook instead of pdf or any other format.
+`-t [TARGET]`, `--target [TARGET]` : select the target for the compilation. `main` is the default target. You can use any target defined in the `book.yml` document, and any format supported by md2book (See supported formats). If the target is a valid format name or alias but is not defined in the configuration file, it will defaults to the `main` target, where the format is replaced by the one you gave. For exemple, if you use `md2book -t ebook`, it will compile the `main` target, but into an ebook instead of pdf or any other format. You can use this argument multiple times to compile multiple targets.
 
 `-o [OUTPUT]`, `--output [OUTPUT]` : Change the output directory of md2book, and create the files in this directory.
  
 `--open` : Automatically open the document created by md2book with the default software of your system. Usefull to have a quick preview of the documents or of the changes.
+
+`--remove-images` : Remove all images in the document.
+`-a`, `--all` : Build all targets defined in the "all" field in the configuration file.
 
 ## Compiling directly a markdown file
 
@@ -34,8 +37,16 @@ If the path given to the command is a markdown file, a simple configuration file
 # Compile all *book.yml in the subdirectories and open the pdf files
 md2book --open  # Or
 md2book --open .
+
 # Compile a book to html
 md2book -t html path/to/my_book.yml
+
+# Compile a book to epub and pdf
+md2book path/to/my_book.yml -t epub -t html
+
+# Compile all targets
+md2book -a
+
 # Creates a configuration file for a markdown file and compile it to docx, open the docx file
 md2book path/to/chapter.md -t docx --open
 ```
