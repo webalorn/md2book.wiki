@@ -17,6 +17,10 @@ targets:
 To have a good-looking book, you might want to add some informations:
 
 ```yaml
+all:
+  - pdf
+  - html
+
 targets:
   main:
     chapters:
@@ -43,6 +47,11 @@ All fields can be removed and ignored. You can split your documents into as many
 
 ```yaml
 compile_in : generated # Subdirectory where the generated files will be placed
+
+all: # All targets compiled when using the -a or --all option
+  - pdf
+  - html
+  - target2
 
 targets:
   main: # This target MUST be present
