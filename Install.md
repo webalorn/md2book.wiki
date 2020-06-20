@@ -1,13 +1,13 @@
-Currently, the only way to install md2book is manually, by downloading or cloning the repository.
+Md2book is available on pip, but you can also install is manually. It requires the following dependencies : `pandoc` and `wkhtmltopdf`. You need to have python and pip installed on your computer.
 
-# Dependencies
+# Installing Dependencies
 
-Md2book needs the following python packages : `pyyaml`, `markdown`, `pdfkit`, `python-docx`, and the command line utilities `wkhtmltopdf` and `pandoc`.
+- [pandoc installation instructions](https://pandoc.org/installing.html)
+- wkhtmltopdf : install the package, or [download it on the website](https://wkhtmltopdf.org/downloads.html)
 
 ### Mac OS
 
 ```
-pip install --upgrade pyyaml markdown pdfkit python-docx
 brew install Caskroom/cask/wkhtmltopdf
 brew install pandoc
 ```
@@ -15,18 +15,20 @@ brew install pandoc
 ### Linux Debian / Ubuntu
 
 ```
-pip install --upgrade pyyaml markdown pdfkit python-docx
 sudo apt-get install pandoc xvfb libfontconfig wkhtmltopdf
 ```
 
-- `pyyaml` is used to read configuration files
-- `markdown` (python-markdown) is used to convert markdown to html (and then to pdf)
-- `pdfkit` is a python interface to `wkhtmltopdf`, to convert html page to pdf
-    - `xvfb` and `libfontconfig` are `wkhtmltopdf` dependencies
-- `pandoc` is used to convert markdown to docx, ebook, odt.... (But gives less control than python-markdown)
+# Install md2book
 
+## Using pip (recommended)
 
-# Installation
+```bash
+pip install --upgrade md2book
+# Or
+python3 -m pip install --upgrade md2book
+```
+
+## From source code
 
 [Download the source code](https://github.com/webalorn/md2book/archive/master.zip), or clone the repository using :
 
@@ -34,13 +36,16 @@ sudo apt-get install pandoc xvfb libfontconfig wkhtmltopdf
 git clone https://github.com/webalorn/md2book
 ````
 
-## Make an alias
-
-Given that `md2book` is just a python file in a folder, you might want to use it as a command. Currently, the best way I see is to add an alias to your `.bashrc` or `.zshrc`. All the documentation is written with the `md2book` command used instead of `python some/path/to/md2book.py`
+You will need to install some python packages : `pyyaml`, `markdown`, `pdfkit`, `python-docx`.
 
 ```bash
-alias md2book = python path/to/your/installation/.../sources/md2book.py
 # Or
-alias md2book = python3 path/to/your/installation/.../sources/md2book.py
+python3 -m pip install --upgrade pyyaml markdown pdfkit python-docx
+```
+
+Finally, you can make an alias if you want to use md2book more easily.
+
+```bash
+alias md2book = python3 path/to/your/installation/__main__.py
 ```
 
