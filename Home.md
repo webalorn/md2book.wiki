@@ -2,10 +2,11 @@ This wiki contains the full documentation of md2book. If you haven't read the [r
 
 ## Usage notes
 
+- In the configuration, path relative to your home directory (`~/some/path`) do not work. Use absolute paths instead.
 - The markdown and html documents generated are not completely portable, because they reference the fonts and images that are external files on your system.
 - Generating pdf takes some time, this is the expected behaviour, because they are generated using webkit from the html document. You can generate the same pdf with the html file, and using print -> print to pdf in you browser.
 - The docx and odt files generated do not support all styles and functionalities. Md2book is design to publish using pdf / ebook / html. Docx should be used to share a work-in-progress draft.
-- In the configuration, path relative to your home directory (`~/some/path`) do not work. Use absolute paths instead.
+- Footnotes are placed at the end of the document.
 
 ### Known issues
 
