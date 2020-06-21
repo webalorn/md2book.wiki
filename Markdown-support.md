@@ -10,3 +10,6 @@ The markdown syntax supported is :
 - Tables
 - HTML elements
 - Simple line break are kept (transformed into the `<br />` HTML element)
+- LaTeX math equations
+  - Inline equations : surrounded by $ (`$<equation>$`), rendered inside the text.
+  - Block equations : surrounded by $$$ (`$$$<equation on multiple lines>$$$`), rendered as a block.
