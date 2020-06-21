@@ -95,7 +95,7 @@ targets:
         - "path/to/your/font"
 
     toc :
-      enable : null # See below
+      enable : yes # See below
       level : 2 # Depth of titles included in the table of contents (1-6)
 
     style :
@@ -135,7 +135,7 @@ targets:
       - another_target
 ```
 
-- `enable-toc` : A table of content will be inserted in the documents if `[TOC]` is found in the file. This field overwrite this behaviour if set to `yes` or `no`.
+- `enable-toc` : A table of content will be inserted at the beginning of the document. If the `[TOC]` tag is found in the markdown code, it add ANOTHER table where the tag is found. If you want a table of contents at the beginning, use `enable-toc` (it gives better results for ebooks). If you want a table of content at the end, use a `[TOC]` tag.
 - `toc-level` can be 0 (disable TOC), 1, 2, 3, 4, 5 or 6. If it is lower, more titles are included int the table of cotent.
 - `chapter-level` is used in ebooks to split the book into chapters. The chapters are NOT split
 - `titlepage` will create a title page using the title, the subtitle, the image given, and the following metadata : abstract, authors, and thanks
