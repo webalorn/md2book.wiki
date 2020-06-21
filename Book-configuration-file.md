@@ -135,10 +135,10 @@ targets:
       - another_target
 ```
 
-- `enable-toc` : A table of content will be inserted at the beginning of the document. If the `[TOC]` tag is found in the markdown code, it add ANOTHER table where the tag is found. If you want a table of contents at the beginning, use `enable-toc` (it gives better results for ebooks). If you want a table of content at the end, use a `[TOC]` tag.
-- `toc-level` can be 0 (disable TOC), 1, 2, 3, 4, 5 or 6. If it is lower, more titles are included int the table of cotent.
+- `toc : enable` : A table of content will be inserted at the beginning of the document (enabled by default). If the `[TOC]` tag is found in the markdown code, it add ANOTHER table where the tag is found. If you want a table of contents at the beginning, use `toc : enable` (it gives better results for ebooks). If you want a table of content at the end, use a `[TOC]` tag (and maybe set `toc : enable : false`)
+- `toc: level` can be 0 (disable TOC), 1, 2, 3, 4, 5 or 6. If it is lower, more titles are included int the table of cotent.
 - `chapter-level` is used in ebooks to split the book into chapters. The chapters are NOT split
-- `titlepage` will create a title page using the title, the subtitle, the image given, and the following metadata : abstract, authors, and thanks
+- `titlepage : enable` will create a title page using the title, the subtitle, the image given, and the following metadata : abstract, authors, and thanks
 - `fonts` : for more informations, visit the font page of the wiki
 
 ## About units
