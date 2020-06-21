@@ -148,14 +148,16 @@ The units used wiht md2book (in the configuration and with templates) are the sa
 - `pt`, `cm`, `px` : absolute units. Example : `3px`, `20.5pt`, `1.2cm`
 - `em` : relative size of the text. `1em` won't change the size, `3.723em` will multiply it by 3.723
 
-# Default settings
+## Default settings
 
-The file `generated_default_settings.yml`, located at the root of the project, contains the settings of the default target. This file is also accessible [here on the repository](https://github.com/webalorn/md2book/blob/master/generated_default_settings.yml). If you edit it, it will be regenerated each time you use `md2book`.
+The default settings are located in the [generated_default_settings file(https://github.com/webalorn/md2book/blob/master/generated_default_settings.yml).
 
-You can override these settings by writing your own configuration into `default_settings.yml`. It will replace the default file. For examples, this kind of settings can be useful :
+# Global settings
+
+You can override the default settings by using the configuration file located in your home directory, at `~/.md2book/settings.yml`. Here is an example of useful setting file:
 
 ```yaml
 default_target:
-  format: ebook
+  format: ebook # Or html, pdf, docx, ...
   by: "Your name"
 ```
