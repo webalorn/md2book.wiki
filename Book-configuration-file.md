@@ -56,7 +56,8 @@ all: # All targets compiled when using the -a or --all option
 targets:
   main: # This target MUST be present
     chapters :
-      - chapter1.md
+      - main_chapter.md
+      - chapter*.md # Will include every chapter (chapter1.md, chapter2.md...)
       - "other chapters..."
     name : 'name_of_the_book' # Name of the file created
     title : "The super title of my book !" # The title displayed
@@ -148,11 +149,24 @@ The units used wiht md2book (in the configuration and with templates) are the sa
 - `pt`, `cm`, `px` : absolute units. Example : `3px`, `20.5pt`, `1.2cm`
 - `em` : relative size of the text. `1em` won't change the size, `3.723em` will multiply it by 3.723
 
+## Using wildcards
+
+```yaml
+targets:
+  main:
+    chapters:
+      - chapter*/part*.md
+```
+
+This code example will include every part of every chapter. Files like `chapter2/part1.md` or `chapter5/part5.md` will be included in the book.
+
+# Settings
+
 ## Default settings
 
 The default settings are located in the [generated_default_settings file(https://github.com/webalorn/md2book/blob/master/generated_default_settings.yml).
 
-# Global settings
+## Global settings
 
 You can override the default settings by using the configuration file located in your home directory, at `~/.md2book/settings.yml`. Here is an example of useful setting file:
 
