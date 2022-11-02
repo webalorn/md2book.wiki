@@ -167,13 +167,13 @@ This code example will include every part of every chapter. Files like `chapter2
 
 ## $LaTeX$
 
-The default aliases are located in the [default_aliases.yml file(https://github.com/webalorn/md2book/blob/master/md2book/data/default_aliases.yml). To write custom aliases, write a similar file and put the path to this file inside the `aliases_file` property.
+The default aliases are located in the [default_aliases.yml file](https://github.com/webalorn/md2book/blob/master/md2book/data/default_aliases.yml). To write custom aliases, write a similar file and put the path to this file inside the `aliases_file` property.
 
 # Settings
 
 ## Default settings
 
-The default settings are located in the [generated_default_settings file(https://github.com/webalorn/md2book/blob/master/md2book/data/generated_default_settings.yml).
+The default settings are located in the [generated_default_settings file](https://github.com/webalorn/md2book/blob/master/md2book/data/generated_default_settings.yml).
 
 ## Global settings
 
