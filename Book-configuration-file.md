@@ -105,6 +105,11 @@ targets:
       indent : 2em # Indentation of paragraphs, remove to disable
       paragraph-spacing : 1em # Space between paragraphs. Set no to remove all space
 
+    latex : # This module allows to convert LaTeX equations to images, and to define custom aliases. See below for details.
+      enable : yes
+      default_aliases : yes
+      aliases_file : path/to/custom_alias_file
+
     metadata : # Used in ebooks and to create cover pages
       author : # if not set, it takes the value of the "by" parameter
         - "name of author 1"
@@ -160,11 +165,15 @@ targets:
 
 This code example will include every part of every chapter. Files like `chapter2/part1.md` or `chapter5/part5.md` will be included in the book.
 
+## $LaTeX$
+
+The default aliases are located in the [default_aliases.yml file(https://github.com/webalorn/md2book/blob/master/md2book/data/default_aliases.yml). To write custom aliases, write a similar file and put the path to this file inside the `aliases_file` property.
+
 # Settings
 
 ## Default settings
 
-The default settings are located in the [generated_default_settings file(https://github.com/webalorn/md2book/blob/master/generated_default_settings.yml).
+The default settings are located in the [generated_default_settings file(https://github.com/webalorn/md2book/blob/master/md2book/data/generated_default_settings.yml).
 
 ## Global settings
 
